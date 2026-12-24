@@ -3,4 +3,4 @@
 - [Privacy Policy](./privacy)
 - [Terms of Use](./terms)
 
-Contact: verline.support@gamil.com
+Contact: verline.support@gmail.com
